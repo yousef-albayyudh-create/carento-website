@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script>matchMedia("(prefers-reduced-motion: reduce)").matches||document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>من نحن | كارنتو</title>
+<meta name="claude:search" content="صفحة من نحن لمنصة كارنتو لتأجير السيارات في الرياض، بالعربي من اليمين لليسار. فيها شخصية أبو مفتاح يلوّح ويتكلم عند الضغط عليه، وقصة الفكرة، والرؤية والرسالة، والقيم، وخط زمني لمراحل الإطلاق، وخلفية خطوط تتفاعل مع اللمس. تشبه صفحات «عن الشركة» في مواقع الشركات الناشئة.">
+<meta name="description" content="تعرّف على كارنتو: منصة سعودية تجمع مكاتب تأجير السيارات المرخصة في الرياض بمكان واحد، وتعطي المستأجر والمكتب أدوات تحمي حق الطرفين.">
+<meta property="og:title" content="من نحن | كارنتو">
+<meta property="og:locale" content="ar_SA">
+<meta name="theme-color" content="#1D1D1F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav aria-label="القائمة الرئيسية">
+  <div class="w">
+    <a class="logo" href="./" aria-label="كارنتو: الصفحة الرئيسية"><img src="assets/logo-dark.png" alt="كارنتو" width="107" height="34"></a>
+    <ul>
+      <li><a href="./#how">كيف يشتغل</a></li>
+      <li><a href="./#inspection">الفحص المصوّر</a></li>
+      <li><a href="./#offices">لأصحاب المكاتب</a></li>
+      <li><a href="about.html" aria-current="page" style="color:var(--or)">من نحن</a></li>
+      <li><a href="./#faq">الأسئلة الشائعة</a></li>
+    </ul>
+    <a class="btn b1 nb" href="#contact">تواصل معنا</a>
+    <button class="mb" id="mb" aria-label="فتح القائمة" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="menu" id="menu" aria-hidden="true">
+  <canvas id="ml" aria-hidden="true"></canvas>
+  <div class="mw">
+    <ol>
+      <li><a href="./"><small>الرئيسية</small>الصفحة الرئيسية</a></li>
+      <li><a href="./#how"><small>للمستأجر</small>كيف يشتغل كارنتو</a></li>
+      <li><a href="./#inspection"><small>الحماية</small>الفحص المصوّر</a></li>
+      <li><a href="./#offices"><small>للشركاء</small>لأصحاب المكاتب</a></li>
+      <li><a href="about.html"><small>قصتنا</small>من نحن</a></li>
+      <li><a href="./#faq"><small>عندك سؤال؟</small>الأسئلة الشائعة</a></li>
+      <li><a href="#contact"><small>نسعد بخدمتك</small>تواصل معنا</a></li>
+    </ol>
+    <div class="mf">
+      <a class="btn b1" href="https://wa.me/966557588287" rel="noopener">واتساب</a>
+      <a class="btn b2" href="tel:+966557588287"><span dir="ltr">055 758 8287</span></a>
+    </div>
+  </div>
+</div>
+<div id="bar"></div>
+<canvas id="bgl" aria-hidden="true"></canvas>
+<header class="ahero">
+  <canvas id="al" aria-hidden="true"></canvas>
+  <div class="w">
+    <div style="padding-bottom:clamp(36px,6vw,72px)">
+      <p class="kick">من نحن</p>
+      <h1>نبني طريقة أوضح لتأجير السيارات في الرياض</h1>
+      <p class="lead">كارنتو منصة سعودية تجمع مكاتب تأجير السيارات المرخصة بمكان واحد. نبيها تجربة واضحة للمستأجر من أول بحث لين يسلّم المفتاح، وشراكة عادلة للمكتب.</p>
+    </div>
+    <div class="who">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="250" cy="210" r="150" fill="#2A2A2E"/><ellipse cx="250" cy="382" rx="80" ry="10" fill="#000" opacity=".45"/><g id="am" data-x="250" data-y="380" data-s=".9" data-face="-1"></g></svg>
+      <button class="amhit" id="amhit" aria-label="سلّم على أبو مفتاح"></button>
+      <div class="bub" id="bub" aria-live="polite" data-lines="هلا والله… أنا أبو مفتاح!|كارنتو مننا وفينا، من الرياض.|هدفنا: تأجير بدون مفاجآت.|اضغط علي إذا تبي سالفة ثانية!">هلا والله… أنا أبو مفتاح!</div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="w story">
+    <div>
+      <p class="kick">قصتنا</p>
+      <h2>بدأت الفكرة من مشوار متعب</h2>
+    </div>
+    <div>
+      <p>اللي استأجر سيارة يعرف القصة: تتصل على مكتب ورا مكتب عشان تعرف وش المتوفر، والشروط ما تنقال إلا عند الكاونتر، وعند التسليم يبدأ النقاش على خدش ما تدري هو جديد ولا قديم.</p>
+      <p>وبالمقابل، مكتب التأجير الصغير يشتغل بجهد كبير، بس ما عنده طريقة سهلة يوصل فيها للعميل اللي يدور سيارة في حيّه، ولا أدوات تحمي حقه لما ترجع السيارة فيها ضرر.</p>
+      <p>من هنا جات كارنتو: منصة وحدة تخلي العرض والشروط واضحة قبل الحجز، وتوثّق حالة السيارة بالصور، وتعطي المكتب ظهور رقمي بدون ما يفتح فرع جديد.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="w vm">
+    <div class="v"><b>رؤيتنا</b><p>أن يكون تأجير السيارة في السعودية واضح وموثوق، مثل أي حجز تسويه من جوالك.</p></div>
+    <div class="m"><b>رسالتنا</b><p>نجمع مكاتب التأجير المرخصة بمكان واحد، ونعطي المستأجر والمكتب أدوات تحمي حق الطرفين.</p></div>
+  </div>
+</section>
+
+<section class="band" style="background:#fff">
+  <div class="w">
+    <p class="kick">قيمنا</p>
+    <h2>أربعة أشياء ما نتنازل عنها</h2>
+    <div class="vals2">
+      <div><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><h3>الوضوح أولًا</h3><p>السعر والشروط والتأمين مكتوبة قدامك قبل ما تحجز.</p></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>حماية الطرفين</h3><p>الفحص المصوّر يحفظ حق المستأجر وحق المكتب بنفس الوقت.</p></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg><h3>شريك للمكاتب</h3><p>نكبر مع مكاتب التأجير المحلية، ما ننافسها.</p></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><h3>مكاتب مرخصة</h3><p>نتأكد من ترخيص كل مكتب قبل ما ينضم للمنصة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="w c">
+    <p class="kick">وين وصلنا</p>
+    <h2>الطريق للإطلاق</h2>
+    <p class="lead">نشتغل الحين مع مكاتب الرياض استعدادًا للإطلاق، وبنعلن الموعد أول ما يتحدد.</p>
+    <ol class="road">
+      <li class="now"><i>١</i><b>الحين</b><p>نتواصل مع مكاتب الرياض ونجهّز صفحاتهم.</p></li>
+      <li><i>٢</i><b>الإطلاق</b><p>كارنتو متاح للمستأجرين في الرياض.</p></li>
+      <li><i>٣</i><b>التوسع</b><p>مدن ثانية في المملكة بعد الرياض.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <canvas id="cl" aria-hidden="true"></canvas>
+  <div class="w">
+    <h2>تبي تعرف أكثر؟</h2>
+    <p class="lead">سواء كنت مستأجر أو صاحب مكتب، فريق كارنتو يسعد بخدمتك.</p>
+    <div class="cta">
+      <a class="btn b3" href="https://wa.me/966557588287" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>راسلنا واتساب</a>
+      <a class="btn b2" href="tel:+966557588287">اتصل بنا</a>
+    </div>
+    <div class="num">055 758 8287</div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <div class="fc">
+      <img src="assets/logo-light.png" alt="كارنتو" width="95" height="30">
+      <p>منصة سعودية تجمع مكاتب تأجير السيارات في الرياض بمكان واحد.</p>
+    </div>
+    <div class="fc"><b>الصفحات</b><a href="./">الرئيسية</a><a href="about.html">من نحن</a><a href="./#offices">لأصحاب المكاتب</a><a href="./#faq">الأسئلة الشائعة</a></div>
+    <div class="fc"><b>تواصل</b><a href="https://wa.me/966557588287" rel="noopener">واتساب</a><a href="tel:+966557588287" dir="ltr">055 758 8287</a><span class="en">www.carento-sa.com</span></div>
+  </div>
+  <div class="w cp">© <span id="yr">2026</span> كارنتو. جميع الحقوق محفوظة.</div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn b1" href="https://wa.me/966557588287" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>واتساب</a>
+  <a class="btn b3" href="tel:+966557588287"><svg class="ic" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>اتصل</a>
+</div>
+
+<script src="js/rig.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
