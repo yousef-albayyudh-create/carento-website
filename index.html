@@ -125,7 +125,10 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .char img{width:100%;aspect-ratio:524/470;object-fit:cover;object-position:top;background:linear-gradient(#FFF5EF,#fff)}
 .char div{padding:4px 22px 22px}
 .char p{color:var(--g);font-size:15.5px;margin:6px 0 0}
-@media(max-width:860px){.chars{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+@media(max-width:860px){.chars{grid-template-columns:1fr;max-width:520px;margin-inline:auto}}
+@media(max-width:600px){.char{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center;text-align:start}.char img{aspect-ratio:auto;height:150px;object-fit:contain;object-position:center}.char div{padding:14px 14px 14px 16px}.char h3{font-size:19px}.char p{font-size:14.5px}
+.hero .cta .btn,.off .cta .btn,.contact .cta .btn{flex:1 1 100%;justify-content:center}
+nav .logo{display:flex;align-items:center;min-height:44px}.steps li{padding:20px 18px}.pain{padding:22px 20px}}
 /* faq */
 .faq{max-width:820px;margin:30px auto 0}
 details{background:#fff;border-radius:18px;border:1px solid var(--gl);margin-bottom:12px}
@@ -359,9 +362,9 @@ footer .en{direction:ltr;unicode-bidi:isolate}
     <h2>تعرّف على فريق كارنتو</h2>
     <p class="lead">بتشوفهم في مقاطعنا: قصص السيارات، ونصايح المشاوير، وفعاليات الرياض.</p>
     <div class="chars">
-      <div class="char"><img src="assets/abu-muftah.png" alt="أبو مفتاح: رجل سعودي بثوب وغترة ماسك مفتاح برتقالي" width="524" height="590" loading="lazy"><div><h3>أبو مفتاح</h3><p>راوي «قصص السيارات». عاش مع السيارات عمر كامل، ولكل سيارة عنده قصة.</p></div></div>
-      <div class="char"><img src="assets/sanad.png" alt="سند: شاب بكاب وشماغ برتقالي يلوّح" width="524" height="590" loading="lazy"><div><h3>سند</h3><p>رفيق المشاوير. أول الحاضرين في الكشتات والفعاليات، ومعه نصيحة لكل طلعة.</p></div></div>
-      <div class="char"><img src="assets/karo.png" alt="كارو: سيارة برتقالية بعيون وابتسامة" width="524" height="590" loading="lazy"><div><h3>كارو</h3><p>سيارة كارنتو المبتسمة. ترافق الكل في كل مشوار.</p></div></div>
+      <div class="char"><img src="assets/abu-muftah.png" alt="أبو مفتاح: رجل سعودي بثوب وغترة ماسك مفتاح برتقالي" width="524" height="590"><div><h3>أبو مفتاح</h3><p>راوي «قصص السيارات». عاش مع السيارات عمر كامل، ولكل سيارة عنده قصة.</p></div></div>
+      <div class="char"><img src="assets/sanad.png" alt="سند: شاب بكاب وشماغ برتقالي يلوّح" width="524" height="590"><div><h3>سند</h3><p>رفيق المشاوير. أول الحاضرين في الكشتات والفعاليات، ومعه نصيحة لكل طلعة.</p></div></div>
+      <div class="char"><img src="assets/karo.png" alt="كارو: سيارة برتقالية بعيون وابتسامة" width="524" height="590"><div><h3>كارو</h3><p>سيارة كارنتو المبتسمة. ترافق الكل في كل مشوار.</p></div></div>
     </div>
   </div>
 </section>
