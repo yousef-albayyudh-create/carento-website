@@ -311,3 +311,70 @@ footer .cp{display:block;border-top:1px solid #333;padding-block:18px 26px;font-
   .lb[data-i="3"]{right:30%!important;left:auto!important;top:104%!important}
   .xft span:first-child{display:none}
 }
+/* ---------- v6: compact, refined mobile ---------- */
+.xp{background:var(--orl);height:260vh}
+.xp .stk{justify-content:center;gap:clamp(10px,3vh,28px)}
+.xp .stage{margin:0 auto}
+@media(max-width:700px){
+  body{font-size:14.5px;line-height:1.75}
+  .w{padding:0 18px}
+  .band{padding:44px 0}
+  h2{font-size:24px;margin-bottom:8px}
+  h3{font-size:16.5px}
+  .kick{font-size:12.5px;margin-bottom:4px}
+  .lead{font-size:14.5px}
+  .btn{min-height:44px;font-size:14.5px;padding:0 18px;gap:8px}
+  .btn svg{width:17px;height:17px}
+  /* hero: Abu Muftah + phone first */
+  .hero .w{display:flex;flex-direction:column;gap:0;padding-top:8px}
+  .hero .art{order:-1;margin:0 -18px -6px;width:calc(100% + 36px)}
+  .hero .tag{font-size:12px;padding:2px 12px 4px;margin-bottom:10px}
+  .hero h1{font-size:30px;line-height:1.2;margin-bottom:10px}
+  .hero .lead{font-size:14px;line-height:1.75;margin-bottom:0}
+  .hero .cta{gap:8px;margin:16px 0 26px}
+  .hero .cta .btn{flex:1 1 0;padding:0 10px}
+  .bub{font-size:12px!important}
+  /* values strip */
+  .vals .w>div{padding:12px 0;font-size:13.5px}
+  .vals b{font-size:15px}
+  /* exploded car */
+  .xp{height:230vh}
+  .xp .stk{gap:6px}
+  .xhd{padding-top:0}
+  .xct{font-size:11.5px}.xct b{font-size:22px}
+  .xft{display:none}
+  /* cards */
+  .steps{gap:10px!important}
+  .steps li{padding:16px;border-radius:16px;display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start}
+  .steps li::before{width:30px;height:30px;font-size:14px;margin:2px 0 0;grid-row:span 2}
+  .steps li p{font-size:13.5px;margin:2px 0 0}
+  .pains{gap:10px!important}
+  .pain{padding:16px;border-radius:16px}
+  .pain .q{font-size:15.5px;margin-bottom:4px}
+  .pain .a{font-size:13.5px}
+  .insp li{font-size:13.5px;margin-bottom:8px;gap:8px}
+  .insp li .ic{width:16px;height:16px}
+  .board{padding:14px;border-radius:18px}
+  .shot{font-size:12px;padding:6px}
+  .feat{gap:10px!important}
+  .feat div{padding:16px;border-radius:16px}
+  .feat .ic{width:20px;height:20px;margin-bottom:6px}
+  .feat p{font-size:13.5px}
+  .chars{gap:10px!important}
+  .char img{height:110px!important}
+  .char div{padding:10px 12px!important}
+  .char h3{font-size:16px!important}.char p{font-size:13px!important}
+  details{border-radius:14px;margin-bottom:8px}
+  summary{font-size:15px;padding:14px 16px}
+  summary::after{font-size:20px}
+  details p{padding:0 16px 14px;font-size:13.5px}
+  .contact h2{font-size:26px}
+  footer{font-size:13px}
+  .mb{width:40px;height:40px;border-radius:12px}
+  .dock{padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px))}
+  .dock .btn{min-height:42px}
+}
+@media(max-width:700px){
+  .hero .w{padding-top:34px}
+  .xp .stk{gap:44px}
+}
