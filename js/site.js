@@ -148,5 +148,36 @@
     addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(draw); } }, {passive: true});
     addEventListener('resize', draw); draw();
   }
+
+  /* ---- draggable papers ---- */
+  const tix = document.getElementById('tix');
+  if (tix) {
+    const tks = [...tix.querySelectorAll('.tk')], st = tks.map(() => ({x: 0, y: 0, r: 0, moved: false}));
+    let z = 10;
+    const set = (tk, o, sc = 1) => { tk.style.transform = `translate3d(${o.x}px,${o.y}px,0) rotate(${o.r}deg) scale(${sc})`; };
+    const place = () => {
+      const W = tix.offsetWidth, H = tix.offsetHeight;
+      tks.forEach((tk, i) => {
+        const o = st[i]; if (o.moved) { o.x = Math.min(o.x, W - tk.offsetWidth); return set(tk, o); }
+        const w = tk.offsetWidth, mob = W < 520;
+        const P = mob ? [[W - w - 6, 4, 6], [6, 92, -7], [(W - w) / 2, 190, 3]] : [[W - w - 20, 10, 7], [W * .08, 70, -8], [(W - w) / 2, 175, 3]];
+        [o.x, o.y, o.r] = P[i]; o.y = Math.min(o.y, H - tk.offsetHeight); set(tk, o);
+      });
+    };
+    tks.forEach((tk, i) => {
+      const o = st[i]; let on = false, sx, sy, ox, oy, lx, vx = 0;
+      tk.addEventListener('pointerdown', e => { on = true; tk.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = o.x; oy = o.y; lx = e.clientX; tk.style.zIndex = ++z; tk.style.transition = 'box-shadow .2s'; tk.style.boxShadow = '0 26px 50px rgba(80,30,0,.35)'; });
+      tk.addEventListener('pointermove', e => {
+        if (!on) return; vx = e.clientX - lx; lx = e.clientX; o.moved = true;
+        const W = tix.offsetWidth, H = tix.offsetHeight, w = tk.offsetWidth, h = tk.offsetHeight;
+        o.x = Math.max(-w * .25, Math.min(W - w * .75, ox + e.clientX - sx)); o.y = Math.max(-20, Math.min(H - h * .6, oy + e.clientY - sy));
+        set(tk, {x: o.x, y: o.y, r: Math.max(-14, Math.min(14, vx * 1.2))}, 1.05);
+      });
+      const up = () => { if (!on) return; on = false; o.r = Math.max(-8, Math.min(8, vx)); tk.style.transition = 'transform .55s cubic-bezier(.3,1.5,.5,1),box-shadow .3s'; tk.style.boxShadow = ''; set(tk, o); };
+      tk.addEventListener('pointerup', up); tk.addEventListener('pointercancel', up);
+    });
+    place(); addEventListener('resize', place);
+    if (document.fonts) document.fonts.ready.then(place);
+  }
   document.getElementById('yr').textContent = new Date().getFullYear();
 }

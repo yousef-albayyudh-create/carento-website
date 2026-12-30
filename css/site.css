@@ -378,3 +378,34 @@ footer .cp{display:block;border-top:1px solid #333;padding-block:18px 26px;font-
   .hero .w{padding-top:34px}
   .xp .stk{gap:44px}
 }
+/* ---------- draggable papers ---------- */
+.tkb{background:var(--or);color:#fff;padding:clamp(56px,7vw,96px) 0;overflow:hidden;position:relative}
+.tkb .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.tkb .kick{color:var(--ink)}
+.tkb h2{font-size:clamp(34px,5vw,60px);line-height:1.1;font-weight:700}
+.tkb .lead{color:#FFF1E8;max-width:40ch}
+.drag{font-size:13px;color:rgba(255,255,255,.85);margin-top:14px;display:flex;align-items:center;gap:8px}
+.drag span{display:inline-block;animation:nud 1.8s ease-in-out infinite}
+@keyframes nud{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}
+.tix{position:relative;height:420px}
+.tk{position:absolute;top:0;left:0;width:250px;background:#FFFDF9;color:var(--ink);padding:16px 18px 14px;border-radius:4px;box-shadow:0 14px 34px rgba(80,30,0,.28);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;font-size:12.5px;line-height:1.7;will-change:transform}
+.tk:active{cursor:grabbing}
+.tk::before,.tk::after{content:"";position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--or);transform:translateY(-50%)}
+.tk::before{left:-8px}.tk::after{right:-8px}
+.tk .th{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px dashed #D9D2C7;padding-bottom:8px;margin-bottom:8px;font-weight:600}
+.tk .th img{height:16px;width:auto}
+.tk ul{list-style:none;margin:0;padding:0}
+.tk li{display:flex;justify-content:space-between;gap:10px;color:var(--ink2)}
+.tk li b{font-weight:500;color:var(--ink)}
+.tk .tt{font-weight:700;font-size:21px;line-height:1.2;margin-top:10px;padding-top:8px;border-top:1.5px dashed #D9D2C7;color:var(--or2)}
+@media(max-width:860px){.tkb .w{grid-template-columns:1fr;gap:10px}}
+@media(max-width:700px){
+  .tkb{padding:44px 0 36px}
+  .tkb h2{font-size:30px}
+  .tix{height:350px}
+  .tk{width:205px;font-size:11.5px;padding:12px 14px 10px}
+  .tk .tt{font-size:17px}
+  .tk .th img{height:13px}
+}
+.tk .tt{white-space:nowrap}
+@media(min-width:861px){.tk{width:300px;font-size:14px;padding:20px 22px 16px}.tk .tt{font-size:24px}.tk .th img{height:19px}.tix{height:460px}}
