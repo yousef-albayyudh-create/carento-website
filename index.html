@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>كارنتو | تأجير السيارات في الرياض بدون مفاجآت</title>
-<meta name="claude:search" content="الموقع التعريفي لمنصة كارنتو لتأجير السيارات في الرياض، بالعربي وبتصميم بسيط فاتح. أول شي سيارة برتقالية تتفكك قطعها وأنت تنزل في الصفحة: الكاميرا والعقد والدرع والمفتاح والعجلات، ومع كل قطعة يطلع عنوان وشرح. بعدها قسم لأصحاب المكاتب والشخصيات والأسئلة الشائعة. يشبه صفحات المنتجات اللي تحكي قصة مع التمرير (scrollytelling).">
+<meta name="claude:search" content="الموقع التعريفي لمنصة كارنتو لتأجير السيارات في الرياض، بأسلوب مجلات الأزياء التحريري: خلفية عظمية فاتحة، وكلمة كارنتو عملاقة حول شخصية أبو مفتاح اللي يلتفت مع الإصبع أو الماوس. فيه سيارة تتفكك قطعها مع التمرير، وبطاقات تنسحب، وخطوط تتفاعل مع اللمس، وقائمة كاملة الشاشة. يشبه مواقع العلامات التجارية الفاخرة (editorial landing page).">
 <meta name="description" content="كارنتو منصة سعودية تجمع مكاتب تأجير السيارات في الرياض بمكان واحد: قارن العروض، اقرأ الشروط قبل الحجز، ووثّق السيارة بالصور. قريبًا في الرياض.">
 <meta property="og:title" content="كارنتو | تأجير السيارات في الرياض بدون مفاجآت">
 <meta property="og:description" content="كارنتو منصة سعودية تجمع مكاتب تأجير السيارات في الرياض بمكان واحد: قارن العروض، اقرأ الشروط قبل الحجز، ووثّق السيارة بالصور. قريبًا في الرياض.">
@@ -13,10 +13,11 @@
 <meta name="theme-color" content="#F1EFEA">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@600;700;800&family=Readex+Pro:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/v4.css?v=5">
+<link rel="stylesheet" href="css/v4.css?v=4r">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
+<div class="cur" id="cur"></div>
 
 <nav id="nav" aria-label="القائمة الرئيسية">
   <div class="w">
@@ -45,10 +46,39 @@
   <div class="mf"><span>الرياض، المملكة العربية السعودية</span><a href="tel:+966557588287" dir="ltr">055 758 8287</a><a href="https://wa.me/966557588287" rel="noopener">واتساب ↖</a></div>
 </div>
 
-<section class="story" id="how">
+<header class="hero" id="top">
+  <canvas id="hl" aria-hidden="true"></canvas>
+  <div class="word" aria-hidden="true"><span>كار</span><span>نتو</span></div>
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">كارنتو: استأجر سيارتك في الرياض بدون مفاجآت</h1>
+  <div class="fig">
+    <svg viewBox="-160 -420 320 440" aria-hidden="true"><ellipse cx="0" cy="2" rx="90" ry="10" fill="#000" opacity=".1"/><g id="am" data-x="0" data-y="0" data-s="1" data-follow="1"></g></svg>
+    <button class="amhit" id="amhit" aria-label="سلّم على أبو مفتاح"></button>
+    <div class="bub" id="bub" aria-live="polite">هلا والله… أنا أبو مفتاح!</div>
+  </div>
+  <div class="corner c-tr"><b>استأجر سيارتك بدون مفاجآت</b>منصة سعودية تجمع مكاتب تأجير السيارات في الرياض بمكان واحد.</div>
+  <div class="corner c-tl"><b>قريبًا</b>الرياض، المملكة العربية السعودية</div>
+  <div class="corner c-br"><b>الشروط قبل الحجز</b>فحص مصوّر · تأكيد التوفر · مكاتب مرخصة</div>
+  <div class="corner c-bl"><a class="ul" href="#offices">عندك مكتب تأجير؟ <span class="arw">←</span></a></div>
+</header>
+
+<section class="intro">
+  <div class="w">
+    <p class="mt rv"><b>كارنتو</b><br>عن المنصة</p>
+    <div>
+      <p class="big" id="say">كارنتو تجمع مكاتب تأجير السيارات في الرياض بمكان واحد. تقارن العروض، وتقرأ الشروط قبل ما تحجز، وتوثّق السيارة بالصور عند الاستلام والتسليم. <em>بدون اتصالات كثيرة، وبدون مفاجآت.</em></p>
+      <div class="r rv"><a class="btn f" href="#how">كيف يشتغل <span class="arw">←</span></a><a class="btn" href="about.html">من نحن</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="xp" id="how">
   <div class="stk">
-    <div class="caps" id="caps"><div class="cap on" data-i="0"><p class="k"><i></i>قريبًا في الرياض</p><h1>استأجر سيارتك<br><em>بدون مفاجآت.</em></h1><p>كارنتو تجمع مكاتب تأجير السيارات في الرياض بمكان واحد. انزل وشوف كيف نحميك في كل مشوار.</p></div><div class="cap" data-i="1"><p class="k"><i></i>١ من ٥ · الحماية</p><h2>فحص<br>مصوّر.</h2><p>٧ صور للسيارة بتاريخ ووقت عند الاستلام، ونفسها عند التسليم. أي ضرر جديد يبان للطرفين.</p></div><div class="cap" data-i="2"><p class="k"><i></i>٢ من ٥ · الوضوح</p><h2>الشروط<br>قبل الحجز.</h2><p>السعر والتأمين والكيلوات وسياسة الإلغاء مكتوبة قدامك قبل ما تحجز.</p></div><div class="cap" data-i="3"><p class="k"><i></i>٣ من ٥ · الأمان</p><h2>تأكيد<br>التوفر.</h2><p>تدفع بعد ما يأكد المكتب إن السيارة موجودة، عشان ما تدفع على سيارة مو متوفرة.</p></div><div class="cap" data-i="4"><p class="k"><i></i>٤ من ٥ · الثقة</p><h2>مكاتب<br>مرخصة.</h2><p>نتأكد من ترخيص كل مكتب قبل ما ينضم للمنصة.</p></div><div class="cap" data-i="5"><p class="k"><i></i>٥ من ٥ · الاختيار</p><h2>قارن<br>العروض.</h2><p>مكاتب الرياض جنب بعض: الأسعار والشروط بوضوح، بدون اتصال على مكتب ورا مكتب.</p></div><div class="cap" data-i="6"><p class="k"><i></i>كارنتو</p><h2>هذي<br><em>كارنتو.</em></h2><p>تأجير بدون مفاجآت. قريبًا في الرياض.</p><div class="r"><a class="btn f" href="https://wa.me/966557588287" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>واتساب</a><a class="btn" href="#offices">عندي مكتب تأجير <span class="arw">←</span></a></div></div><div class="prog" id="prog"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div></div>
-    <div class="stage2" id="stage" aria-hidden="true"><div class="pc" data-k="body" data-s="0" data-x="0" data-y="0" data-r="0" style="left:0;top:16%;width:100%;height:61%"><svg viewBox="0 0 600 220"><defs>
+    <div class="w hd">
+      <div><p class="mt">كيف يحميك كارنتو</p><h2>كل قطعة<br>محسوبة.</h2></div>
+      <div class="ct2"><b id="xn">٠</b>من ٤ ضمانات</div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="pc" data-k="body" style="left:0;top:18%;width:100%;height:66.7%"><svg viewBox="0 0 600 220"><defs>
 <linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA36B"/><stop offset=".45" stop-color="#F57F40"/><stop offset="1" stop-color="#C9541C"/></linearGradient>
 <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4452"/><stop offset="1" stop-color="#151A21"/></linearGradient>
 <linearGradient id="hl2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
@@ -62,10 +92,48 @@
 <path d="M538 112 Q560 116 564 130 L540 128 Z" fill="#FFF3D6"/><path d="M38 124 Q40 114 56 112 L58 128 Z" fill="#9E1F10"/>
 <path d="M88 168 A54 54 0 0 1 196 168 Z M402 168 A54 54 0 0 1 510 168 Z" fill="#1A1A1A"/>
 <rect x="250" y="158" width="100" height="6" rx="3" fill="#000" opacity=".15"/>
-</svg></div><div class="pc" data-k="cam" data-s="1" data-x="-0.01" data-y="-0.27" data-r="-8" style="left:43.5%;top:34%;width:13%;aspect-ratio:110/84"><svg viewBox="0 0 110 84"><path d="M8 22Q8 14 16 14H34L42 4H68L76 14H94Q102 14 102 22V74Q102 80 96 80H14Q8 80 8 74Z" fill="#111"/><circle cx="55" cy="46" r="22" fill="#2B2B2B" stroke="#F1EFEA" stroke-width="4"/><circle cx="55" cy="46" r="11" fill="#F57F40"/><circle cx="88" cy="26" r="4" fill="#F57F40"/></svg></div><div class="pc" data-k="doc" data-s="2" data-x="-0.34" data-y="-0.16" data-r="-12" style="left:45%;top:32%;width:10%;aspect-ratio:90/110"><svg viewBox="0 0 90 110"><path d="M6 4H64L84 24V106H6Z" fill="#fff" stroke="#111" stroke-width="2.5"/><path d="M64 4V24H84" fill="none" stroke="#111" stroke-width="2.5"/><g stroke="#111" stroke-width="2.5" stroke-linecap="round"><path d="M18 40H70M18 52H70M18 64H56"/></g><path d="M18 84L26 92L42 76" stroke="#F57F40" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="pc" data-k="shd" data-s="3" data-x="0" data-y="0.24" data-r="0" style="left:45.5%;top:38%;width:9%;aspect-ratio:.9"><svg viewBox="0 0 90 100"><path d="M45 4L84 18V48Q84 82 45 96Q6 82 6 48V18Z" fill="#F57F40"/><path d="M28 50L40 62L64 38" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="pc" data-k="key" data-s="4" data-x="0.33" data-y="-0.15" data-r="20" style="left:43%;top:40%;width:14%;aspect-ratio:2"><svg viewBox="0 0 120 60"><circle cx="26" cy="30" r="20" fill="none" stroke="#111" stroke-width="9"/><path d="M46 30H112M92 30V46M106 30V42" stroke="#111" stroke-width="9" stroke-linecap="round"/><rect x="18" y="4" width="16" height="10" rx="3" fill="#F57F40"/></svg></div><div class="pc" data-k="w1" data-s="5" data-x="-0.05" data-y="0.14" data-r="-260" style="left:15.7%;top:45%;width:15.3%;aspect-ratio:1"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#141414"/><circle cx="50" cy="50" r="42" fill="#1F1F1F"/><circle cx="50" cy="50" r="30" fill="#CFCBC4"/><circle cx="50" cy="50" r="30" fill="none" stroke="#9C978F" stroke-width="2"/><g stroke="#9C978F" stroke-width="6" stroke-linecap="round"><path d="M50 26V40M50 60V74M26 50H40M60 50H74M33 33L43 43M57 57L67 67M67 33L57 43M43 57L33 67"/></g><circle cx="50" cy="50" r="8" fill="#F57F40"/></svg></div><div class="pc" data-k="w2" data-s="5" data-x="0.05" data-y="0.14" data-r="260" style="left:68.2%;top:45%;width:15.3%;aspect-ratio:1"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#141414"/><circle cx="50" cy="50" r="42" fill="#1F1F1F"/><circle cx="50" cy="50" r="30" fill="#CFCBC4"/><circle cx="50" cy="50" r="30" fill="none" stroke="#9C978F" stroke-width="2"/><g stroke="#9C978F" stroke-width="6" stroke-linecap="round"><path d="M50 26V40M50 60V74M26 50H40M60 50H74M33 33L43 43M57 57L67 67M67 33L57 43M43 57L33 67"/></g><circle cx="50" cy="50" r="8" fill="#F57F40"/></svg></div><div class="tag2" data-s="1" style="right:44%;top:2%">فحص مصوّر</div><div class="tag2" data-s="2" style="left:1%;top:27%">الشروط قبل الحجز</div><div class="tag2" data-s="3" style="right:42%;top:94%">تأكيد التوفر</div><div class="tag2" data-s="4" style="right:1%;top:28%">مكتب مرخص</div><div class="tag2" data-s="5" style="left:63%;top:100%">قارن العروض</div></div>
-    <div class="scr" id="scr">انزل ↓</div>
+</svg></div>
+      <div class="pc" data-k="w1" data-x="-.05" data-y=".13" data-r="-260" style="left:15.7%;top:50.9%;width:15.3%;aspect-ratio:1"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#141414"/><circle cx="50" cy="50" r="42" fill="#1F1F1F"/><circle cx="50" cy="50" r="30" fill="#CFCBC4"/><circle cx="50" cy="50" r="30" fill="none" stroke="#9C978F" stroke-width="2"/><g stroke="#9C978F" stroke-width="6" stroke-linecap="round"><path d="M50 26V40M50 60V74M26 50H40M60 50H74M33 33L43 43M57 57L67 67M67 33L57 43M43 57L33 67"/></g><circle cx="50" cy="50" r="8" fill="#F57F40"/></svg></div>
+      <div class="pc" data-k="w2" data-x=".05" data-y=".13" data-r="260" style="left:68.2%;top:50.9%;width:15.3%;aspect-ratio:1"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#141414"/><circle cx="50" cy="50" r="42" fill="#1F1F1F"/><circle cx="50" cy="50" r="30" fill="#CFCBC4"/><circle cx="50" cy="50" r="30" fill="none" stroke="#9C978F" stroke-width="2"/><g stroke="#9C978F" stroke-width="6" stroke-linecap="round"><path d="M50 26V40M50 60V74M26 50H40M60 50H74M33 33L43 43M57 57L67 67M67 33L57 43M43 57L33 67"/></g><circle cx="50" cy="50" r="8" fill="#F57F40"/></svg></div>
+      <div class="pc" data-k="cam" data-x="-.01" data-y="-.2" data-r="-8" data-o="1" style="left:45%;top:40%;width:11%;aspect-ratio:110/84"><svg viewBox="0 0 110 84"><path d="M8 22Q8 14 16 14H34L42 4H68L76 14H94Q102 14 102 22V74Q102 80 96 80H14Q8 80 8 74Z" fill="#111"/><circle cx="55" cy="46" r="22" fill="#2B2B2B" stroke="#F1EFEA" stroke-width="4"/><circle cx="55" cy="46" r="11" fill="#F57F40"/><circle cx="88" cy="26" r="4" fill="#F57F40"/></svg></div>
+      <div class="pc" data-k="doc" data-x="-.32" data-y="-.14" data-r="-12" data-o="1" style="left:46%;top:36%;width:8%;aspect-ratio:90/110"><svg viewBox="0 0 90 110"><path d="M6 4H64L84 24V106H6Z" fill="#fff" stroke="#111" stroke-width="2.5"/><path d="M64 4V24H84" fill="none" stroke="#111" stroke-width="2.5"/><g stroke="#111" stroke-width="2.5" stroke-linecap="round"><path d="M18 40H70M18 52H70M18 64H56"/></g><path d="M18 84L26 92L42 76" stroke="#F57F40" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pc" data-k="key" data-x=".32" data-y="-.12" data-r="20" data-o="1" style="left:44%;top:44%;width:12%;aspect-ratio:2"><svg viewBox="0 0 120 60"><circle cx="26" cy="30" r="20" fill="none" stroke="#111" stroke-width="9"/><path d="M46 30H112M92 30V46M106 30V42" stroke="#111" stroke-width="9" stroke-linecap="round"/><rect x="18" y="4" width="16" height="10" rx="3" fill="#F57F40"/></svg></div>
+      <div class="pc" data-k="shd" data-x="0" data-y=".22" data-r="0" data-o="1" style="left:46.5%;top:42%;width:7%;aspect-ratio:.9"><svg viewBox="0 0 90 100"><path d="M45 4L84 18V48Q84 82 45 96Q6 82 6 48V18Z" fill="#F57F40"/><path d="M28 50L40 62L64 38" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="lb" data-i="0" style="right:57%;top:2%"><i></i><b>فحص مصوّر</b>٧ صور بتاريخ ووقت عند الاستلام والتسليم.</div>
+      <div class="lb" data-i="1" style="right:86%;top:12%"><i></i><b>الشروط قبل الحجز</b>السعر والتأمين والإلغاء مكتوبة قدامك.</div>
+      <div class="lb" data-i="2" style="left:84%;top:16%"><i></i><b>مكتب مرخص</b>نتأكد من ترخيص كل مكتب قبل ضمه.</div>
+      <div class="lb" data-i="3" style="right:57%;top:88%"><i></i><b>تأكيد التوفر</b>تدفع بعد ما يأكد المكتب إن السيارة موجودة.</div>
+    </div>
+    <div class="w ft"><span>انزل عشان تفك السيارة</span><span class="bar"><i id="xbar"></i></span><span>كارنتو · الحماية</span></div>
   </div>
 </section>
+
+<section class="steps" id="steps">
+  <div class="w">
+    <div class="sh"><h2 class="rv">أربع خطوات.</h2><p class="rv">صممنا الحجز حول أكثر الأشياء اللي تزعّل المستأجر: سعر يتغير، وشروط ما تنقال، وخلاف على خدش عند التسليم.</p></div>
+    <div class="rows">
+      <div class="row rv"><span class="n">١</span><h3>حدد مشوارك</h3><p>التاريخ، والحي، ونوع السيارة اللي تناسبك.</p><span class="ar">←</span></div>
+      <div class="row rv"><span class="n">٢</span><h3>قارن العروض</h3><p>الأسعار والشروط من مكاتب الرياض جنب بعض، بوضوح.</p><span class="ar">←</span></div>
+      <div class="row rv"><span class="n">٣</span><h3>احجز بعد التأكيد</h3><p>المكتب يأكد إن السيارة متوفرة، وبعدها تدفع.</p><span class="ar">←</span></div>
+      <div class="row rv"><span class="n">٤</span><h3>صوّر واستلم</h3><p>فحص مصوّر عند الاستلام، ونفسه عند التسليم.</p><span class="ar">←</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="band">
+  <canvas id="bl" aria-hidden="true"></canvas>
+  <div class="w">
+    <p class="mt">وعدنا لك</p>
+    <div class="big3" id="big3"><span>تأجير</span><span>بدون</span><span>مفاجآت.</span></div>
+    <div class="tix" id="tix">
+      <div class="tk" style="--x:.4;--y:-1.0;--r:-8deg"><div class="th"><img src="assets/logo-dark.png" alt=""><span>عقد واضح</span></div><ul><li>السعر<b>مكتوب ✓</b></li><li>التأمين<b>مكتوب ✓</b></li><li>الكيلوات<b>مكتوبة ✓</b></li><li>الإلغاء<b>مكتوب ✓</b></li></ul><div class="tt">الشروط قبل الحجز</div></div>
+      <div class="tk" style="--x:.03;--y:-.68;--r:6deg"><div class="th"><img src="assets/logo-dark.png" alt=""><span>فحص التسليم</span></div><ul><li>الأمام والخلف<b>✓</b></li><li>الجوانب<b>✓</b></li><li>العدّاد والوقود<b>✓</b></li><li>المقاعد<b>✓</b></li></ul><div class="tt">٧ صور</div></div>
+      <div class="tk" style="--x:.2;--y:-.32;--r:-3deg"><div class="th"><img src="assets/logo-dark.png" alt=""><span>حجزك</span></div><ul><li>المكتب<b>مرخص ✓</b></li><li>التوفر<b>مؤكد ✓</b></li><li>الدفع<b>بعد التأكيد ✓</b></li></ul><div class="tt">مؤكد</div></div>
+    </div>
+    <p class="drag">↔ اسحب البطاقات · بطاقات توضيحية</p>
+  </div>
+</section>
+
 <section class="off" id="offices">
   <div class="w">
     <div>
@@ -83,6 +151,7 @@
     </ol>
   </div>
 </section>
+
 <section class="chars">
   <div class="w">
     <div class="sh"><h2 class="rv">الفريق.</h2><p class="rv">بتشوفهم في مقاطعنا: قصص السيارات، ونصايح المشاوير، وفعاليات الرياض.</p></div>
@@ -93,6 +162,7 @@
     </div>
   </div>
 </section>
+
 <section class="faq" id="faq">
   <div class="w">
     <h2 class="rv">أسئلة.</h2>
@@ -121,6 +191,8 @@
   </div>
 </footer>
 <div class="dock" id="dock"><a href="https://wa.me/966557588287" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>واتساب</a><a href="tel:+966557588287"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>اتصال</a></div>
-<script src="js/v5.js?v=5"></script>
+<script src="js/rig.js?v=4r"></script>
+<script src="js/characters.js?v=4r"></script>
+<script src="js/v4.js?v=4r"></script>
 </body>
 </html>
