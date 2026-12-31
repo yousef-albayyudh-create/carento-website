@@ -409,3 +409,24 @@ footer .cp{display:block;border-top:1px solid #333;padding-block:18px 26px;font-
 }
 .tk .tt{white-space:nowrap}
 @media(min-width:861px){.tk{width:300px;font-size:14px;padding:20px 22px 16px}.tk .tt{font-size:24px}.tk .th img{height:19px}.tix{height:460px}}
+/* ---------- v8: exploded car laptop fix ---------- */
+.lb{max-width:none;padding:5px 12px;border-radius:999px;font-size:0;box-shadow:0 6px 16px rgba(120,50,0,.1);white-space:nowrap}
+.lb b{display:inline;font-size:13px}
+.lb span{display:none}
+.xft{display:none}
+.xbody{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:clamp(24px,4vw,64px);width:100%;max-width:1200px;margin:0 auto;padding:0 max(5vw,16px) 24px}
+.xp .stage{width:min(700px,60vw,calc((100svh - 250px) * 1.2));margin:6% 0 10%;flex:none}
+.gls{list-style:none;margin:0;padding:0;width:280px;flex:none;display:grid;gap:10px}
+.gls li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:12px 14px;font-size:13.5px;line-height:1.6;color:var(--g);opacity:.35;transform:translateX(-10px);transition:opacity .4s,transform .4s,box-shadow .4s}
+.gls li.on{opacity:1;transform:none;box-shadow:0 10px 26px rgba(245,127,64,.14)}
+.gls i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--or);color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.gls b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+@media(max-width:960px){.gls{display:none}.xp .stage{width:min(700px,86vw,calc((100svh - 250px) * 1.2))}}
+@media(max-width:700px){.xbody{padding:0;flex:none}.xp .stage{width:92vw;margin:0}}
+/* characters: full figures, no empty space */
+@media(min-width:601px){
+  .chars{max-width:980px;margin-inline:auto}
+  .char{display:flex;flex-direction:column}
+  .char img{aspect-ratio:auto;height:260px;object-fit:contain;object-position:center bottom;padding:22px 22px 0;background:linear-gradient(#FFF1E8,#fff)}
+  .char div{padding:14px 22px 22px;text-align:center}
+}

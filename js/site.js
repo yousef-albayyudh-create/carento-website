@@ -142,7 +142,7 @@
         pc.style.transform = `translate(${+pc.dataset.x * W * q}px,${+pc.dataset.y * W * q}px) rotate(${+pc.dataset.r * q}deg)`;
         if (pc.dataset.o) pc.style.opacity = cl(q * 2.2, 0, 1);
       });
-      let on = 0; lbs.forEach((l, i) => { const v = q > .55 + i * .1; l.classList.toggle('on', v); on += v; });
+      const gls = document.querySelectorAll('#gl li'); let on = 0; lbs.forEach((l, i) => { const v = q > .55 + i * .1; l.classList.toggle('on', v); if (gls[i]) gls[i].classList.toggle('on', v); on += v; });
       xn.textContent = '٠١٢٣٤'[on]; xbar.style.transform = `scaleX(${p})`;
     };
     addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(draw); } }, {passive: true});

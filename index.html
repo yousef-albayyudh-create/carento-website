@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#F57F40">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -123,6 +123,7 @@
       <div><p class="kick">كيف يحميك كارنتو</p><h2>كل قطعة محسوبة.</h2></div>
       <div class="xct"><b id="xn">٠</b>من ٤ ضمانات</div>
     </div>
+    <div class="xbody">
     <div class="stage" id="stage">
       <div class="pc" data-k="body" style="left:0;top:18%;width:100%;height:66.7%"><svg viewBox="0 0 600 220"><defs>
 <linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA36B"/><stop offset=".45" stop-color="#F57F40"/><stop offset="1" stop-color="#C9541C"/></linearGradient>
@@ -145,10 +146,17 @@
       <div class="pc" data-k="doc" data-x="-.32" data-y="-.14" data-r="-12" data-o="1" style="left:46%;top:36%;width:8%;aspect-ratio:90/110"><svg viewBox="0 0 90 110"><path d="M6 4H64L84 24V106H6Z" fill="#fff" stroke="#111" stroke-width="2.5"/><path d="M64 4V24H84" fill="none" stroke="#111" stroke-width="2.5"/><g stroke="#111" stroke-width="2.5" stroke-linecap="round"><path d="M18 40H70M18 52H70M18 64H56"/></g><path d="M18 84L26 92L42 76" stroke="#F57F40" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="pc" data-k="key" data-x=".32" data-y="-.12" data-r="20" data-o="1" style="left:44%;top:44%;width:12%;aspect-ratio:2"><svg viewBox="0 0 120 60"><circle cx="26" cy="30" r="20" fill="none" stroke="#111" stroke-width="9"/><path d="M46 30H112M92 30V46M106 30V42" stroke="#111" stroke-width="9" stroke-linecap="round"/><rect x="18" y="4" width="16" height="10" rx="3" fill="#F57F40"/></svg></div>
       <div class="pc" data-k="shd" data-x="0" data-y=".22" data-r="0" data-o="1" style="left:46.5%;top:42%;width:7%;aspect-ratio:.9"><svg viewBox="0 0 90 100"><path d="M45 4L84 18V48Q84 82 45 96Q6 82 6 48V18Z" fill="#F57F40"/><path d="M28 50L40 62L64 38" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="lb" data-i="0" style="right:57%;top:2%"><i></i><b>فحص مصوّر</b>٧ صور بتاريخ ووقت عند الاستلام والتسليم.</div>
-      <div class="lb" data-i="1" style="right:86%;top:12%"><i></i><b>الشروط قبل الحجز</b>السعر والتأمين والإلغاء مكتوبة قدامك.</div>
-      <div class="lb" data-i="2" style="left:84%;top:16%"><i></i><b>مكتب مرخص</b>نتأكد من ترخيص كل مكتب قبل ضمه.</div>
-      <div class="lb" data-i="3" style="right:57%;top:88%"><i></i><b>تأكيد التوفر</b>تدفع بعد ما يأكد المكتب إن السيارة موجودة.</div>
+      <div class="lb" data-i="0" style="right:50%;top:-1%"><i></i><b>فحص مصوّر</b><span>٧ صور بتاريخ ووقت عند الاستلام والتسليم.</span></div>
+      <div class="lb" data-i="1" style="right:80%;top:6%"><i></i><b>الشروط قبل الحجز</b><span>السعر والتأمين والإلغاء مكتوبة قدامك.</span></div>
+      <div class="lb" data-i="2" style="left:80%;top:10%"><i></i><b>مكتب مرخص</b><span>نتأكد من ترخيص كل مكتب قبل ضمه.</span></div>
+      <div class="lb" data-i="3" style="right:48%;top:93%"><i></i><b>تأكيد التوفر</b><span>تدفع بعد ما يأكد المكتب إن السيارة موجودة.</span></div>
+    </div>
+      <ol class="gls" id="gl">
+        <li><i>١</i><div><b>فحص مصوّر</b>٧ صور بتاريخ ووقت عند الاستلام والتسليم.</div></li>
+        <li><i>٢</i><div><b>الشروط قبل الحجز</b>السعر والتأمين والإلغاء مكتوبة قدامك.</div></li>
+        <li><i>٣</i><div><b>مكتب مرخص</b>نتأكد من ترخيص كل مكتب قبل ضمه.</div></li>
+        <li><i>٤</i><div><b>تأكيد التوفر</b>تدفع بعد ما يأكد المكتب إن السيارة موجودة.</div></li>
+      </ol>
     </div>
     <div class="w xft"><span>انزل عشان تفك السيارة</span><span class="xbar"><i id="xbar"></i></span><span>كارنتو · الحماية</span></div>
   </div>
@@ -302,8 +310,8 @@
   <a class="btn b3" href="tel:+966557588287"><svg class="ic" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>اتصل</a>
 </div>
 
-<script src="js/rig.js?v=8"></script>
-<script src="js/characters.js?v=8"></script>
-<script src="js/site.js?v=8"></script>
+<script src="js/rig.js?v=9"></script>
+<script src="js/characters.js?v=9"></script>
+<script src="js/site.js?v=9"></script>
 </body>
 </html>
